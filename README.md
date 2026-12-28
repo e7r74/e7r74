@@ -1,26 +1,34 @@
-![Header](https://capsule-render.vercel.app/api?type=waving&color=auto&height=200&section=header&text=Fullstack%20Developer&fontSize=65)
 
-# Hi there! I'm Yerkhan Joldassov 👋
+# Hi, I'm Yerkhan Joldassov 👋
 
-I'm a **Fullstack / Backend Developer** based in Almaty, Kazakhstan 🇰🇿  
-I build scalable web applications and microservices using **Java (Spring Boot)** on the backend and modern frameworks (**React / Next.js**) on the frontend.
+### Junior Java Backend Developer | Spring Boot | PostgreSQL
 
----
+I'm a Backend Developer based in Almaty, Kazakhstan 🇰🇿
 
-### 🛠 My Tech Stack:
-- **Backend:** Java, Spring Boot, Spring Data JPA, Spring Security, REST API, Microservices, Hibernate.
-- **Frontend:** React, Next.js, TypeScript, JavaScript, Tailwind CSS.
-- **Databases & Tools:** PostgreSQL, Docker, Docker Compose, Git, Postman, Vite, Vercel.
+I build REST APIs and backend applications using Java and Spring Boot. I have practical experience working on an LMS platform and developing secure applications with JWT and Keycloak.
 
+## 🛠 Tech Stack
 
+**Backend:** Java 17, Spring Boot, Spring Security, Hibernate, Spring Data JPA, REST API
 
-### 🚀 Technologies & Tools:
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=spring&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
-![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white)
-![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)
-![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
+**Databases:** PostgreSQL, SQL, Liquibase
+
+**Infrastructure:** Docker, Docker Compose, Keycloak, MinIO
+
+**Testing:** JUnit 5, Mockito, MockMvc
+
+**Tools:** Git, Gradle, Swagger / OpenAPI
+
+**AI:** Learning LLM Integration, RAG, AI Agents and MCP
+
+## 🚀 Featured Projects
+
+- **[Internship-BL](https://github.com/e7r74/Internship-BL)** — LMS Backend API with Spring Boot, Keycloak, PostgreSQL and MinIO.
+- **[YandexMusic-bec](https://github.com/e7r74/YandexMusic-bec)** — Music Streaming REST API with Java and Spring Boot.
+- **[YandexMusic-front](https://github.com/e7r74/YandexMusic-front)** — React frontend for the music streaming application.
+
+## 📫 Contact Me
+
+- **GitHub:** [@e7r74](https://github.com/e7r74)
+- **Telegram:** [@Joldassov](https://t.me/Joldassov)
+- **Location:** Almaty, Kazakhstan 🇰🇿
