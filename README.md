@@ -29,7 +29,7 @@ location: "Almaty, Kazakhstan 🇰🇿"
 focus:
   - "Building scalable REST APIs with Java & Spring Boot"
   - "Developing secure systems using JWT & Keycloak"
-  - "Working on LMS platforms & media streaming backends"
+  - "Working on an LMS platform and a music streaming project"
 learning:
   - "LLM Integration, RAG, AI Agents & MCP"
 ```
